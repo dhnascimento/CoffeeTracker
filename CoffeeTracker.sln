@@ -9,6 +9,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeeTracker.Core", "src\C
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeeTracker.Data", "src\CoffeeTracker.Data\CoffeeTracker.Data.csproj", "{2747D2D7-04DC-4658-8E26-2FC9CDA6323C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeeTracker.Pipeline", "src\CoffeeTracker.Pipeline\CoffeeTracker.Pipeline.csproj", "{AAFB8C00-B597-422C-889A-FD7C34A9D554}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeeTracker.Cli", "src\CoffeeTracker.Cli\CoffeeTracker.Cli.csproj", "{31B9E7E1-2852-48AE-9F9E-75800150080E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -26,9 +30,19 @@ Global
 		{2747D2D7-04DC-4658-8E26-2FC9CDA6323C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2747D2D7-04DC-4658-8E26-2FC9CDA6323C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2747D2D7-04DC-4658-8E26-2FC9CDA6323C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AAFB8C00-B597-422C-889A-FD7C34A9D554}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AAFB8C00-B597-422C-889A-FD7C34A9D554}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AAFB8C00-B597-422C-889A-FD7C34A9D554}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AAFB8C00-B597-422C-889A-FD7C34A9D554}.Release|Any CPU.Build.0 = Release|Any CPU
+		{31B9E7E1-2852-48AE-9F9E-75800150080E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31B9E7E1-2852-48AE-9F9E-75800150080E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31B9E7E1-2852-48AE-9F9E-75800150080E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31B9E7E1-2852-48AE-9F9E-75800150080E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{8A62653D-BC43-430D-B329-5F2D23A3D9C0} = {F333395E-BA12-4A7D-8D2B-565306B45CBC}
 		{2747D2D7-04DC-4658-8E26-2FC9CDA6323C} = {F333395E-BA12-4A7D-8D2B-565306B45CBC}
+		{AAFB8C00-B597-422C-889A-FD7C34A9D554} = {F333395E-BA12-4A7D-8D2B-565306B45CBC}
+		{31B9E7E1-2852-48AE-9F9E-75800150080E} = {F333395E-BA12-4A7D-8D2B-565306B45CBC}
 	EndGlobalSection
 EndGlobal
