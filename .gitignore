@@ -1,0 +1,31 @@
+## .NET
+bin/
+obj/
+publish/
+
+## User-specific
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet
+**/packages/
+*.nupkg
+**/project.assets.json
+**/project.nuget.cache
+
+## VS / Rider
+.vs/
+.idea/
+*.rsuser
+
+## Data
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+## OS
+Thumbs.db
+Desktop.ini
+.DS_Store
